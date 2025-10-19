@@ -14,10 +14,22 @@ public class Root {
 		System.out.println("push the code in master");
 	}
 
+	private void tester2() {
+		System.out.println("Project is cloned");
+	}
+	private void tester2A() {
+		System.out.println("Tester2 is check-out");
+	}
+	private void tester2B() {
+		System.out.println("Tester2 requsted for pull");
+	}
 	public static void main(String[] args) {
 		Root r=new Root();
 		r.manager1();
 		r.manager1A();
 		r.manager1B();
+		r.tester2();
+		r.tester2A();
+		r.tester2B();
 	}
 }
