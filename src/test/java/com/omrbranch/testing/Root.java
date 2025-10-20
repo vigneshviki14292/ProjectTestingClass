@@ -14,6 +14,15 @@ public class Root {
 		System.out.println("push the code in master");
 	}
 
+	private void tester1() {
+		System.out.println("project clone created");
+	}
+	private void tester1A() {
+		System.out.println("Tester1 Check-out done");
+	}
+	private void tester1B() {
+		System.out.println("Checked Status and code is Pushed");
+	}
 	private void tester2() {
 		System.out.println("Project is cloned");
 	}
@@ -27,14 +36,19 @@ public class Root {
 		System.out.println("Tester2 requsted for pull again");
 
 	}
+	
 	public static void main(String[] args) {
 		Root r=new Root();
 		r.manager1();
 		r.manager1A();
 		r.manager1B();
+		r.tester1();
+		r.tester1A();
+		r.tester1B();
 		r.tester2();
 		r.tester2A();
 		r.tester2B();
 		r.tester2C();
+		
 	}
 }
